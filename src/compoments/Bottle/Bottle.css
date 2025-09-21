@@ -1,0 +1,9 @@
+.card{
+    border: 2px solid cadetblue;
+    padding: 20px;
+    border-radius: 12px;
+}
+ .card img{
+    border-radius: 12px;
+    width: 250px;
+ }
